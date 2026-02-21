@@ -1,0 +1,2 @@
+# y
+lua .script
